@@ -17,3 +17,7 @@ Frozen protocol/implementation precedes first outputs in private history. Indepe
 ## What is unresolved
 
 Whether the printed expression is a typo, how the authors implemented it, and its effect on their full simulations are unverified. No author code was executed. Scalar Gaussian checks do not establish network consistency, robot performance, real sensor calibration, or safety. Finite-grid weights are approximate; ties and identical controls are retained. No real-world dataset or human evaluation. The next substantive step would be an author-confirmed implementation and matched GP/network benchmarks before any broader conclusion.
+
+## Cross-platform publication correction
+
+First Linux CI49290277360 passed the same primary counts and the independent mathematical checker, then failed a byte-for-byte Mac/Linux JSON comparison before deployment. Original Mac outputs and four frozen inputs remain unchanged. A separate release-only portability gate now reproduces in a temporary directory, compares all numeric fields with absolute tolerance1e-10 and relative tolerance1e-12, and records every non-unique identical-control weight change. It separately requires all identical-control sampled objectives to be zero within tolerance. This changes no study inputs, outcome definitions or saved scientific outputs. Same-Mac first/fresh remains byte-identical; cross-platform is a numerical comparison, not a byte-identity claim. The first CI failure is retained in private publication evidence.

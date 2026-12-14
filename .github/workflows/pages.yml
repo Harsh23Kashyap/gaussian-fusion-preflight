@@ -28,6 +28,10 @@ jobs:
         run: |
           python verify_release.py
           node --check web/app.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: portability-report
+          path: PORTABILITY_REPORT.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
