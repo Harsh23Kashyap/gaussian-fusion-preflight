@@ -1,0 +1,5 @@
+# Fusion Preflight
+
+A compact instrument bench, not a paper landing page. Warm graph paper, aubergine ink, orange printed-expression curves, green integral curves; Georgia display and native sans body for offline delivery. Asymmetric header leads directly to the visual experiment. No decorative counters or invented performance claims.
+
+Two tabs separate source-objective review from repeated-information algebra. A 36-pair case selector and three unit buttons change a source-bound SVG objective plot and readable table. A slider follows both curves without confusing the two vertical scales. Exports include all assumptions and selected case. Notes stay local, keyed to case. Errors leave controls disabled until a real retry succeeds. Finite explain animation can be stopped and respects CSS reduced motion. All research details in disclosures. Keyboard focus, named SVG, table fallback, responsive composition, generous controls, no autoplay. Manual speech, OS-motion and exhaustive assistive-tech gaps must remain explicit if not tested.

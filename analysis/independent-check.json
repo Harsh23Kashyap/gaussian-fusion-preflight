@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "cases": 108,
+  "quadratures": 540,
+  "max_error": 3.552713678800501e-15,
+  "checker": "Independent original-density Simpson quadrature; midpoint identity; scale and repeat identities"
+}
